@@ -33,3 +33,49 @@ button {
 button:hover {
   background: #6d28d9;
 }
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 16px auto;
+  max-width: 420px;
+  box-shadow: 0 4px 20px rgba(90, 60, 160, 0.12);
+}
+
+#total-signups {
+  font-size: 48px;
+  color: #7c5cbf;
+  margin: 8px 0;
+}
+
+.bar-wrap {
+  background: #ece5fa;
+  border-radius: 999px;
+  height: 18px;
+  overflow: hidden;
+}
+
+#signup-bar {
+  background: linear-gradient(90deg, #b79ced, #7c5cbf);
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  transition: width 0.6s ease;
+}
+
+.hint {
+  color: #8a7ca8;
+  font-size: 14px;
+}
+
+#signup-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#signup-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0ebfa;
+}
