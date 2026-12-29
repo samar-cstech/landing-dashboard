@@ -1,52 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background: #f3f0ff;
-  color: #2d1b4e;
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f3efff 0%, #e4d9ff 45%, #ffd9ec 100%);
+  min-height: 100vh;
+  color: #2e2450;
+}
+
+.hero {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 80px 24px;
   text-align: center;
-  padding: 40px 20px;
 }
 
-header h1 {
-  color: #7c3aed;
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  margin: 0 0 16px;
+  background: linear-gradient(90deg, #5b3ea8, #b04fd8, #ff6fa5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
-main h2 {
-  font-size: 36px;
+.hero p {
+  font-size: 18px;
+  color: #5d5285;
 }
 
-input {
-  padding: 12px;
-  border: 1px solid #c4b5fd;
-  border-radius: 8px;
-  width: 260px;
+form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 32px 0 16px;
+}
+
+input[type="email"] {
+  padding: 14px 20px;
+  border: 2px solid rgba(124, 92, 191, 0.25);
+  border-radius: 999px;
+  font-size: 16px;
+  width: 300px;
+  background: rgba(255, 255, 255, 0.8);
+  outline: none;
+}
+
+input[type="email"]:focus {
+  border-color: #7c5cbf;
 }
 
 button {
-  padding: 12px 20px;
-  background: #7c3aed;
-  color: white;
+  padding: 14px 28px;
   border: none;
-  border-radius: 8px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(90deg, #7c5cbf, #b04fd8);
   cursor: pointer;
+  box-shadow: 0 8px 24px rgba(124, 92, 191, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 button:hover {
-  background: #6d28d9;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(124, 92, 191, 0.45);
+}
+
+a {
+  color: #7c5cbf;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
 }
 
 .card {
-  background: white;
-  border-radius: 16px;
-  padding: 24px;
-  margin: 16px auto;
-  max-width: 420px;
-  box-shadow: 0 4px 20px rgba(90, 60, 160, 0.12);
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 24px;
+  padding: 28px;
+  margin: 18px auto;
+  max-width: 440px;
+  box-shadow: 0 12px 32px rgba(90, 60, 160, 0.15);
 }
 
 #total-signups {
-  font-size: 48px;
-  color: #7c5cbf;
+  font-size: 56px;
   margin: 8px 0;
+  background: linear-gradient(90deg, #5b3ea8, #b04fd8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .bar-wrap {
@@ -57,7 +110,7 @@ button:hover {
 }
 
 #signup-bar {
-  background: linear-gradient(90deg, #b79ced, #7c5cbf);
+  background: linear-gradient(90deg, #b79ced, #7c5cbf, #ff6fa5);
   height: 100%;
   width: 0;
   border-radius: 999px;
@@ -76,6 +129,6 @@ button:hover {
 }
 
 #signup-list li {
-  padding: 8px 0;
-  border-bottom: 1px solid #f0ebfa;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(124, 92, 191, 0.12);
 }
