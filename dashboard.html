@@ -9,9 +9,18 @@
 <body>
   <main class="hero">
     <h1>Flowday Dashboard 📊</h1>
-    <p>Total signups</p>
-    <h2 id="total-signups">0</h2>
-    <ul id="signup-list"></ul>
+    <div class="card">
+      <p>Total signups</p>
+      <h2 id="total-signups">0</h2>
+      <div class="bar-wrap">
+        <div id="signup-bar"></div>
+      </div>
+      <p class="hint">Goal: 10 signups</p>
+    </div>
+    <div class="card">
+      <h3>Signup list</h3>
+      <ul id="signup-list"></ul>
+    </div>
     <p><a href="index.html">← Back to Flowday</a></p>
   </main>
   <script src="dashboard.js"></script>
