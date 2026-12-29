@@ -7,4 +7,8 @@ signups.forEach(function (email) {
   const item = document.createElement("li");
   item.textContent = email;
   list.appendChild(item);
+  const percent = Math.min(signups.length * 10, 100);
+document.getElementById("signup-bar").style.width = percent + "%";
 });
+
+
